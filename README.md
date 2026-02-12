@@ -1,16 +1,18 @@
-## Hi there 👋
+## Salam 3likm 👋
 
-<!--
-**mukhtarahmed13/mukhtarahmed13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm [Mukhtar](https://www.linkedin.com/in/mukhtar-ahmed-370bb1230/), a Health Technology Entrepreneur based in Sudan, and Co-Founder at [Afia for Healthcare Services](https://www.afiahealthcare.com/)
 
-Here are some ideas to get you started:
+I specialize in designing and building digital health solutions that enhance the interactions between patients and healthcare providers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe that the most valuable role of technological innovation is to improve people's health and well-being!
+
+My main tech stack is Jupyter Notebook & Jupyter Lab, Python, and JavaScript. My favorite tools are AWS SageMaker, AWS Amplify, Google Keep, Miro, and Asana.
+
+I have got a bunch of pinned projects, but my favorite is the `Brain Tumor Auto-Segmentation for Magnetic Resonance Imaging (MRI)`.
+
+I have built over 10 public repositories, and even more privately.
+
+I'm currently working on building AI models to help patients with chronic diseases patients in their self-administrative health management.
+
+Contact: mukhtarahmed@afiahealthcare.com
+
